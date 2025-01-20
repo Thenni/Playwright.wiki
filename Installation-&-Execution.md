@@ -1,7 +1,6 @@
- ** IDE & Node:**  
-    **IDE - VS code(preferred)** - https://code.visualstudio.com/
+   **IDE - VS code(preferred)** - https://code.visualstudio.com/
 
-    **Node package - npm **- https://nodejs.org/en/download/prebuilt-installer
+   **Node package(npm)** - https://nodejs.org/en/download/prebuilt-installer
 
 **Playwright Installation:**
 
